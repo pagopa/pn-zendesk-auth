@@ -26,6 +26,6 @@
     "axios": "^0.33.0",
     "jsonwebtoken": "^9.0.0",
     "uuid": "^11.0.0",
-    "@aws-sdk/client-secrets-manager":"^3.534.0"
+    "@aws-sdk/client-secrets-manager":"^3.1187.0"
   }
 }
